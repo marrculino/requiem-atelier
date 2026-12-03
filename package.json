@@ -1,0 +1,13 @@
+{
+  "name": "requiem-atelier",
+  "version": "1.0.0",
+  "description": "Réquiem Atelier - web service REST/JSON com NoSQL",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

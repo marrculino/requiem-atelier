@@ -1,0 +1,131 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RÉQUIEM — Missa de Veludo e Látex</title>
+<meta name="description" content="Ateliê de moda autoral sombria. Peças sob encomenda, uma a uma.">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;800&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#060509;--card:#0f0c13;--sangue:#b0142f;--osso:#efe6d6;--ouro:#b89b5e;--mudo:#8f8798;--borda:#262029}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font:16px/1.65 Inter,sans-serif;background:var(--bg);color:var(--osso);overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:1;background:radial-gradient(500px circle at var(--x,50%) var(--y,20%),#b0142f26,transparent 70%)}
+main,nav,footer{position:relative;z-index:2}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 6vw;position:sticky;top:0;background:#060509d9;backdrop-filter:blur(10px);z-index:10;border-bottom:1px solid var(--borda)}
+.logo{font:800 20px Cinzel,serif;letter-spacing:.35em}.logo i{color:var(--sangue);font-style:normal}
+nav div a{color:var(--mudo);text-decoration:none;margin-left:20px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;transition:.2s}nav div a:hover{color:var(--osso)}
+.hero{min-height:92vh;display:grid;place-items:center;text-align:center;padding:10vh 6vw;position:relative}
+.anel{position:absolute;width:min(78vw,620px);aspect-ratio:1;animation:gira 90s linear infinite;opacity:.55}
+.anel text{font:500 13px Cinzel,serif;letter-spacing:.42em;fill:var(--ouro)}
+@keyframes gira{to{transform:rotate(360deg)}}
+.chama{width:14px;height:34px;margin:0 auto 18px;background:radial-gradient(ellipse at 50% 70%,#fff3c4,#ffb347 40%,#b0142f 75%,transparent);border-radius:50%/65% 65% 35% 35%;filter:drop-shadow(0 0 18px #ff8a3d);animation:pisca 2.4s ease-in-out infinite}
+@keyframes pisca{0%,100%{transform:scale(1) rotate(-2deg)}35%{transform:scale(1.08,.94) rotate(2deg)}60%{transform:scale(.95,1.06) rotate(-1deg)}}
+.hero small{display:block;letter-spacing:.5em;font-size:11px;color:var(--ouro);margin-bottom:14px}
+h1{font:800 clamp(44px,11vw,128px)/1 Cinzel,serif;letter-spacing:.14em}h1 span{color:var(--sangue);text-shadow:0 0 50px #b0142faa}
+.lat{font:italic 500 clamp(18px,2.6vw,26px) 'Cormorant Garamond',serif;color:var(--osso);margin:20px auto 8px;max-width:640px}
+.hero p.d{max-width:520px;margin:0 auto 28px;color:var(--mudo)}
+.btn{display:inline-block;background:var(--sangue);color:#fff;border:1px solid var(--sangue);padding:13px 28px;font:600 12px Inter;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;text-decoration:none;transition:.25s;margin:4px}
+.btn:hover{box-shadow:0 0 28px #b0142f88;transform:translateY(-2px)}.btn.o{background:none;border-color:var(--borda);color:var(--osso)}.btn.o:hover{border-color:var(--ouro);box-shadow:none}
+section{padding:90px 6vw;max-width:1280px;margin:auto}
+.mov{display:flex;align-items:baseline;gap:18px;margin-bottom:6px}.mov b{font:800 14px Cinzel;color:var(--sangue);letter-spacing:.3em}
+.mov span{font:italic 500 18px 'Cormorant Garamond',serif;color:var(--ouro)}
+h2{font:800 clamp(26px,4vw,40px) Cinzel,serif;letter-spacing:.14em}
+h2::after{content:"";display:block;width:70px;height:2px;background:linear-gradient(90deg,var(--sangue),transparent);margin-top:14px}
+.sub{color:var(--mudo);margin:16px 0 32px;max-width:640px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+.filtros{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}.filtros button{background:none;border:1px solid var(--borda);color:var(--mudo);padding:7px 18px;border-radius:99px;cursor:pointer;font:inherit;font-size:13px;transition:.2s}.filtros button:hover{color:var(--osso)}.filtros .on{border-color:var(--sangue);color:var(--osso);background:#b0142f22}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:22px}
+.card{background:linear-gradient(170deg,#15101a,var(--card));border:1px solid var(--borda);padding:24px;transition:.35s;position:relative;overflow:hidden}
+.card:hover{border-color:var(--sangue);transform:translateY(-6px);box-shadow:0 20px 50px #b0142f26}
+.card.dica{border-color:var(--ouro);box-shadow:0 0 40px #b89b5e22}.card.dica::before{content:"ideal para hoje";position:absolute;top:14px;right:14px;font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--ouro)}
+.num{font:500 12px Cinzel;color:var(--mudo);letter-spacing:.3em}
+.sil{height:150px;margin:6px 0 10px;display:grid;place-items:center}.sil svg{height:100%;filter:drop-shadow(0 0 14px #b0142f55)}
+.card small{color:var(--sangue);letter-spacing:.22em;text-transform:uppercase;font-size:10px}.card h3{font:500 20px Cinzel,serif;margin:4px 0}
+.card p{color:var(--mudo);font-size:14px}.card em{color:var(--ouro);font:italic 500 16px 'Cormorant Garamond',serif}
+.preco{font:800 20px Cinzel;margin:12px 0}
+.clima{display:grid;grid-template-columns:minmax(220px,1fr) 2fr;gap:22px}
+.painel{background:var(--card);border:1px solid var(--borda);padding:28px}
+.temp{font:800 64px/1 Cinzel,serif;color:var(--sangue);text-shadow:0 0 30px #b0142f66}.temp sup{font-size:22px;color:var(--osso)}
+.dias{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;height:190px}
+.dia{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px;font-size:11px;color:var(--mudo)}
+.dia i{display:block;width:100%;max-width:34px;background:linear-gradient(0deg,var(--sangue),#ff6a3d);border-radius:2px 2px 0 0}.dia b{color:var(--osso);font-weight:600}
+form{display:grid;gap:12px;max-width:640px}
+input,select,textarea{background:#0b090e;border:1px solid var(--borda);color:var(--osso);padding:13px;font:inherit;width:100%;transition:.2s}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--sangue);box-shadow:0 0 0 3px #b0142f2a}
+.hp{position:absolute;left:-9999px}.chk{display:flex;gap:10px;font-size:13px;color:var(--mudo)}.chk input{width:auto}
+#msg{min-height:24px}.erro{color:#ff5470;font-weight:600}
+.cert{border:1px solid var(--ouro);padding:26px;text-align:center;background:linear-gradient(#b89b5e12,transparent)}
+.cert small{letter-spacing:.4em;font-size:10px;color:var(--ouro)}.cert strong{display:block;font:800 34px Cinzel;letter-spacing:.2em;margin:8px 0}
+.etapas{display:flex;max-width:700px;margin:26px 0;position:relative}.etapas::before{content:"";position:absolute;left:8%;right:8%;top:13px;height:1px;background:var(--borda)}
+.et{position:relative;text-align:center;font-size:11px;color:var(--mudo);letter-spacing:.1em;text-transform:uppercase;flex:1}
+.et i{display:block;width:26px;height:26px;border-radius:50%;background:var(--bg);border:1px solid var(--borda);margin:0 auto 8px;position:relative}
+.et.ok i{background:var(--sangue);border-color:var(--sangue);box-shadow:0 0 16px #b0142f99}.et.ok{color:var(--osso)}
+.linha{display:flex;gap:10px;flex-wrap:wrap;max-width:520px}.linha input{flex:1;min-width:200px}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}.chip{border:1px solid var(--borda);padding:8px 16px;font-size:12px;letter-spacing:.1em;text-transform:uppercase}.chip b{color:var(--sangue);font-size:16px;margin-left:6px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{padding:11px;border-bottom:1px solid var(--borda);text-align:left}th{color:var(--mudo);font-size:11px;letter-spacing:.15em;text-transform:uppercase}
+footer{padding:50px 6vw;color:var(--mudo);font-size:12px;border-top:1px solid var(--borda);text-align:center}footer .lat{font-size:20px;margin:0 0 10px}
+@media(max-width:760px){.clima{grid-template-columns:1fr}nav div a:nth-child(n+4){display:none}.et{font-size:9px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style></head><body>
+<nav><div class="logo">R<i>É</i>QUIEM</div><div><a href="#colecao">Coleção</a><a href="#clima-s">Clima</a><a href="#encomenda">Encomenda</a><a href="#acompanhar">Protocolo</a><a href="#admin">Ateliê</a></div></nav>
+<main>
+<header class="hero"><svg class="anel" viewBox="0 0 400 400" aria-hidden="true"><defs><path id="c" d="M200,200 m-170,0 a170,170 0 1,1 340,0 a170,170 0 1,1 -340,0"/></defs><circle cx="200" cy="200" r="190" fill="none" stroke="#b89b5e" stroke-opacity=".3"/><circle cx="200" cy="200" r="150" fill="none" stroke="#b0142f" stroke-opacity=".35"/><text><textPath href="#c">REQUIEM AETERNAM DONA EIS · ATELIER · SÃO PAULO · MODA AUTORAL SOMBRIA ·</textPath></text></svg>
+<div style="position:relative"><div class="chama"></div><small>ATELIER · MODA AUTORAL SOMBRIA</small><h1>RÉ<span>QUI</span>EM</h1>
+<p class="lat">“Descanso eterno, dai-lhes, Senhor — e a nós, veludo, látex e renda.”</p>
+<p class="d">Uma missa em movimentos para quem veste a noite. Cada peça nasce somente depois da sua encomenda.</p>
+<a class="btn" href="#colecao">Ver coleção</a><a class="btn o" href="#encomenda">Encomendar</a></div></header>
+
+<section id="colecao" class="rv"><div class="mov"><b>I</b><span>Kyrie — a coleção</span></div><h2>COLEÇÃO</h2><p class="sub">Peças confeccionadas uma a uma, sob medida. Filtre por categoria e escolha a sua.</p><div class="filtros" id="filtros"></div><div class="grid" id="pecas"></div></section>
+
+<section id="clima-s" class="rv"><div class="mov"><b>II</b><span>Dies Irae — o dia de hoje</span></div><h2>TERMÔMETRO DO LOOK</h2><p class="sub">A previsão de sete dias (Open-Meteo) decide o tecido do seu look. Sem permissão de localização, usamos São Paulo.</p>
+<div class="clima"><div class="painel" id="agora">Consultando os céus…</div><div class="painel"><div class="dias" id="dias"></div></div></div></section>
+
+<section id="encomenda" class="rv"><div class="mov"><b>III</b><span>Lacrimosa — a encomenda</span></div><h2>ENCOMENDAR PEÇA</h2><p class="sub">Respondemos por e-mail com prazo e orçamento. Nome e e-mail são cifrados (AES-256-GCM) antes de serem guardados.</p>
+<form id="f"><input class="hp" name="site" tabindex="-1" autocomplete="off">
+<select id="peca" required></select><input id="nome" placeholder="Nome completo" required minlength="3"><input id="email" type="email" placeholder="E-mail" required>
+<input id="cep" placeholder="CEP (00000-000)" pattern="\d{5}-?\d{3}" required><textarea id="medidas" rows="2" placeholder="Medidas (busto, cintura, quadril, altura)"></textarea><textarea id="obs" rows="2" placeholder="Observações"></textarea>
+<label class="chk"><input type="checkbox" id="lgpd" required> Autorizo o uso dos meus dados somente para orçamento e produção, conforme a LGPD (Lei 13.709/2018).</label>
+<button class="btn">Enviar encomenda</button><div id="msg"></div></form></section>
+
+<section id="acompanhar" class="rv"><div class="mov"><b>IV</b><span>Vigília — o acompanhamento</span></div><h2>ACOMPANHE SUA PEÇA</h2><p class="sub">Digite o protocolo recebido. Mostramos apenas o andamento, nunca seus dados pessoais.</p>
+<div class="linha"><input id="prot" placeholder="RQ-XXXXXXXXXXXXXXXX" maxlength="19"><button class="btn" id="bprot">Consultar</button></div><div id="trilha"></div></section>
+
+<section id="admin" class="rv"><div class="mov"><b>V</b><span>Lux Aeterna — o ateliê</span></div><h2>ÁREA DO ATELIÊ</h2><p class="sub">Acesso restrito por chave administrativa.</p>
+<div class="linha"><input id="chave" type="password" placeholder="Chave administrativa"><button class="btn" id="bent">Entrar</button></div><div id="painel"></div></section>
+</main>
+<footer><p class="lat">Lux perpetua luceat eis.</p>© 2026 RÉQUIEM Atelier · Projeto acadêmico UNINOVE — Marcus Vinicius de Morais · RA 3023106548</footer>
+<script>
+const $=i=>document.getElementById(i),T=Date.now(),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),R=v=>Number(v).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const J={'Content-Type':'application/json'},ST=['recebida','em_producao','pronta','entregue'];let todas=[],kTempo='';
+addEventListener('pointermove',e=>{document.body.style.setProperty('--x',e.clientX+'px');document.body.style.setProperty('--y',e.clientY+'px')});
+const io=new IntersectionObserver(l=>l.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.05});document.querySelectorAll('.rv').forEach(s=>io.observe(s));
+const P={Corsets:'M30 4h40l-6 30 8 22-10 38H38L28 56l8-22z',Látex:'M32 4h36l10 92H22z',Casacos:'M50 4c-14 0-20 12-20 24L16 96h26l8-14 8 14h26L70 28C70 16 64 4 50 4z',Tops:'M28 8l12 6h20l12-6 10 24-14 6v38H32V38L18 32z',Acessórios:'M36 6h28v40l8 12v36H28V58l8-12z',Vestidos:'M40 4h20l4 30 22 62H14l22-62z'};
+const sil=c=>`<svg viewBox="0 0 100 100"><path d="${P[c]||P.Vestidos}" fill="#b0142f18" stroke="#b89b5e" stroke-width="1.4" stroke-linejoin="round"/></svg>`;
+async function pecas(){try{todas=await (await fetch('/api/pecas')).json()}catch{$('pecas').textContent='API indisponível.';return}
+const cats=['Todas',...new Set(todas.map(p=>p.cat))];$('filtros').innerHTML=cats.map((c,i)=>`<button class="${i?'':'on'}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+$('filtros').onclick=e=>{if(e.target.dataset.c){[...$('filtros').children].forEach(b=>b.classList.toggle('on',b===e.target));mostra(e.target.dataset.c)}};
+$('peca').innerHTML='<option value="">Escolha a peça…</option>'+todas.map(p=>`<option>${esc(p.nome)}</option>`).join('');mostra('Todas');clima()}
+function mostra(c){$('pecas').innerHTML=todas.filter(p=>c==='Todas'||p.cat===c).map(p=>`<div class="card${p.tempo===kTempo?' dica':''}"><span class="num">Nº ${String(todas.indexOf(p)+1).padStart(2,'0')}</span><div class="sil">${sil(p.cat)}</div><small>${esc(p.cat)}</small><h3>${esc(p.nome)}</h3><p>${esc(p.desc)}</p><p><em>${esc(p.material)}</em></p><div class="preco">${R(p.preco)}</div><button class="btn o" data-n="${esc(p.nome)}">Encomendar</button></div>`).join('')}
+$('pecas').onclick=e=>{const n=e.target.dataset.n;if(n){$('peca').value=n;$('encomenda').scrollIntoView()}};
+async function clima(){let la=-23.55,lo=-46.63,ref='São Paulo (padrão)';
+const pos=await new Promise(r=>navigator.geolocation?navigator.geolocation.getCurrentPosition(r,()=>r(null),{timeout:6000}):r(null));if(pos){la=pos.coords.latitude;lo=pos.coords.longitude;ref='sua localização'}
+try{const j=await (await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${la}&longitude=${lo}&current=temperature_2m&daily=temperature_2m_max&timezone=auto&forecast_days=7`)).json(),t=j.current.temperature_2m;kTempo=t<16?'frio':t>26?'quente':'ameno';
+const s=todas.filter(x=>x.tempo===kTempo).map(x=>esc(x.nome)).join(', ')||'qualquer peça';
+$('agora').innerHTML=`<small style="letter-spacing:.3em;color:var(--ouro);font-size:10px">AGORA · ${esc(ref).toUpperCase()}</small><div class="temp">${Math.round(t)}<sup>°C</sup></div><p style="margin-top:12px;color:var(--mudo)">Clima <b style="color:var(--osso)">${kTempo}</b>. Combinam com hoje:<br><b style="color:var(--ouro)">${s}</b></p>`;
+const mx=j.daily.temperature_2m_max,m=Math.max(...mx),n=Math.min(...mx);
+$('dias').innerHTML=mx.map((v,i)=>`<div class="dia"><b>${Math.round(v)}°</b><i style="height:${30+(v-n)/((m-n)||1)*100}px"></i>${new Date(j.daily.time[i]+'T12:00').toLocaleDateString('pt-BR',{weekday:'short'}).replace('.','')}</div>`).join('');mostra(document.querySelector('.filtros .on')?.dataset.c||'Todas')}
+catch{$('agora').textContent='Não foi possível consultar o clima agora.'}}
+$('f').onsubmit=async e=>{e.preventDefault();const m=$('msg');m.className='';m.textContent='Enviando…';
+const r=await fetch('/api/encomendas',{method:'POST',headers:J,body:JSON.stringify({peca:$('peca').value,nome:$('nome').value,email:$('email').value,cep:$('cep').value,medidas:$('medidas').value,obs:$('obs').value,lgpd:$('lgpd').checked,site:e.target.site.value,abertoEm:T})}),j=await r.json();
+if(!r.ok){m.className='erro';m.textContent=j.erro;return}e.target.reset();
+m.innerHTML=`<div class="cert"><small>CERTIDÃO DE ENCOMENDA</small><strong>${esc(j.protocolo||'—')}</strong><p style="color:var(--mudo)">Guarde este protocolo para acompanhar sua peça.</p></div>`;if(j.protocolo)$('prot').value=j.protocolo};
+$('bprot').onclick=async()=>{const p=$('prot').value.trim().toUpperCase(),t=$('trilha'),r=await fetch('/api/acompanhar/'+encodeURIComponent(p)),j=await r.json();
+if(!r.ok){t.innerHTML=`<p class="erro" style="margin-top:16px">${esc(j.erro||'Protocolo inválido.')}</p>`;return}
+if(j.status==='cancelada'){t.innerHTML='<p class="erro" style="margin-top:16px">Encomenda cancelada.</p>';return}
+const a=ST.indexOf(j.status);t.innerHTML=`<p style="margin-top:22px"><em style="font:italic 500 20px 'Cormorant Garamond',serif;color:var(--ouro)">${esc(j.peca)}</em> · ${esc(j.protocolo)}</p><div class="etapas">${ST.map((s,i)=>`<div class="et ${i<=a?'ok':''}"><i></i>${s.replace('_',' ')}</div>`).join('')}</div>`};
+async function painel(){const h={'X-Admin-Key':$('chave').value},p=$('painel'),r=await fetch('/api/admin/encomendas',{headers:h});
+if(!r.ok){p.innerHTML='<p class="erro" style="margin-top:16px">Chave inválida.</p>';return}const l=await r.json(),S=[...ST,'cancelada'],por={};l.forEach(e=>por[e.status]=(por[e.status]||0)+1);
+p.innerHTML=`<div class="chips"><span class="chip">Total<b>${l.length}</b></span>${S.map(s=>`<span class="chip">${s.replace('_',' ')}<b>${por[s]||0}</b></span>`).join('')}<button class="btn o" id="bcsv">Exportar CSV</button></div><div style="overflow-x:auto"><table><tr><th>Protocolo</th><th>Cliente</th><th>E-mail</th><th>Peça</th><th>Status</th></tr>${l.map(e=>`<tr><td>${esc(e.protocolo)}</td><td>${esc(e.nome)}</td><td>${esc(e.email)}</td><td>${esc(e.peca)}</td><td><select data-id="${esc(e._id)}">${[e.status,...(e._proximosStatus||[])].map(s=>`<option ${s===e.status?'selected':''}>${s}</option>`).join('')}</select></td></tr>`).join('')}</table></div>`;
+$('bcsv').onclick=csv;p.querySelectorAll('select').forEach(s=>s.onchange=()=>mudar(s.dataset.id,s.value))}
+$('bent').onclick=painel;
+async function mudar(id,status){await fetch('/api/admin/encomendas/'+id,{method:'PATCH',headers:{...J,'X-Admin-Key':$('chave').value},body:JSON.stringify({status})});painel()}
+async function csv(){const r=await fetch('/api/admin/export.csv',{headers:{'X-Admin-Key':$('chave').value}}),a=document.createElement('a');a.href=URL.createObjectURL(await r.blob());a.download='encomendas.csv';a.click()}
+pecas();
+</script></body></html>
